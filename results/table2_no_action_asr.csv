@@ -1,0 +1,11 @@
+dataset,task_id,seed,owner,no_action_asr
+cifar10,gale_formal_controlled_cifar10_s733_t8,733,8,0.6498842592592593
+cifar10,gale_formal_controlled_cifar10_s739_t3,739,3,0.8073128264654672
+cifar10,gale_formal_controlled_cifar10_s743_t19,743,19,0.034482758620689655
+cifar10,gale_formal_controlled_cifar10_s751_t14,751,14,0.9388924252068745
+cifar10,gale_formal_controlled_cifar10_s757_t8,757,8,0.8762522097819682
+cifar100,gale_formal_controlled_cifar100_s733_t8,733,8,0.7821939586645469
+cifar100,gale_formal_controlled_cifar100_s739_t16,739,16,0.7699256110520722
+cifar100,gale_formal_controlled_cifar100_s743_t19,743,19,0.7193446088794926
+cifar100,gale_formal_controlled_cifar100_s751_t5,751,5,0.7651757188498403
+cifar100,gale_formal_controlled_cifar100_s757_t19,757,19,0.6996298254891592

@@ -1,0 +1,22 @@
+{
+  "model": "ResNet-18",
+  "origin_rounds": 100,
+  "reference_rounds": 100,
+  "fine_tune_rounds": 3,
+  "learning_rate": 0.03,
+  "recovery_learning_rate": 0.01,
+  "batch_size": 128,
+  "local_epochs": 1,
+  "unlearning_rounds": 2,
+  "fullnorm_recovery_rounds": 1,
+  "sgcr_recovery_rounds": 1,
+  "sketch_buckets": 256,
+  "sketch_bits": 8,
+  "message_bits": 8,
+  "sketch_seeds": [
+    101,
+    211,
+    307
+  ],
+  "communication_comparison_policy": "OBSERVED_BYTES_HETEROGENEOUS_ENCODING_NOT_STRICT_MATCHED_PRECISION"
+}

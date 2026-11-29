@@ -1,0 +1,3 @@
+platform,convolution_tf32,hits,samples,asr,sample_id,predicted_class,target_minus_best_other_logit
+Linux RTX 3090,on,1476,1887,0.7821939586645469,54886,0,0.0053548813
+Linux RTX 3090,off,1475,1887,0.7816640169581346,54886,2,-0.0024232864

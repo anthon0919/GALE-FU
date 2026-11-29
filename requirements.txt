@@ -1,0 +1,4 @@
+# For CUDA replay, select the matching PyTorch and torchvision wheels first.
+torch>=2.2.1
+torchvision>=0.17.1
+numpy>=1.24.4

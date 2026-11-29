@@ -1,0 +1,374 @@
+{
+  "requests": {
+    "gale_formal_clean_cifar100_s733_t7": {
+      "prepared_sha256": "a5e6215cbb8fa97286ae5262b32a74e3b460d60afb10390f27d47264d5082743",
+      "fedau_sha256": "abdd3a62836e20b551d7a77368a6ac181533da58d30402454688fd431b73457e",
+      "No Action": {
+        "global_probability_vector_l1_to_retraining": 0.9551460425121504,
+        "target_probability_vector_l1_to_retraining": 0.9750197333258551,
+        "retained_accuracy_mean": 0.4114719133293238,
+        "mia_gap_to_retraining_absolute": 0.43137976408118583
+      },
+      "FedAU": {
+        "global_probability_vector_l1_to_retraining": 1.1568601245278713,
+        "mia_gap_to_retraining_absolute": 0.042991720716839266,
+        "retained_accuracy_mean": 0.38506176901933925,
+        "target_probability_vector_l1_to_retraining": 1.2005625491408078
+      }
+    },
+    "gale_formal_clean_cifar100_s739_t10": {
+      "prepared_sha256": "629ed4d6456265f7b872cc5e2fe0132d276b9bb0c3d6a8bf5089b27fedf01c25",
+      "fedau_sha256": "f654ac000551caa3a07b1c7392b1d958fcdf94b35d2a6ecde93e12d8e1ffd4cd",
+      "No Action": {
+        "global_probability_vector_l1_to_retraining": 0.9730034638657719,
+        "target_probability_vector_l1_to_retraining": 1.0027668036303474,
+        "retained_accuracy_mean": 0.40371557356595705,
+        "mia_gap_to_retraining_absolute": 0.40829584713164635
+      },
+      "FedAU": {
+        "global_probability_vector_l1_to_retraining": 1.1631088651317572,
+        "mia_gap_to_retraining_absolute": 0.02525044173438662,
+        "retained_accuracy_mean": 0.37956373534857873,
+        "target_probability_vector_l1_to_retraining": 1.212616473608153
+      }
+    },
+    "gale_formal_clean_cifar100_s743_t14": {
+      "prepared_sha256": "d4c96999a2d21bfed19473f46f3386080c8e9af4891560b43c7c7f8c7175b756",
+      "fedau_sha256": "4d2fca2401c083a82f4d2d9107794f598089abf350d026a4a185acc36a0209a6",
+      "No Action": {
+        "global_probability_vector_l1_to_retraining": 0.9780540809248063,
+        "target_probability_vector_l1_to_retraining": 1.0000301308346233,
+        "retained_accuracy_mean": 0.40843839035288293,
+        "mia_gap_to_retraining_absolute": 0.4407214606113489
+      },
+      "FedAU": {
+        "global_probability_vector_l1_to_retraining": 1.1537411869861545,
+        "mia_gap_to_retraining_absolute": 0.026632331688162925,
+        "retained_accuracy_mean": 0.369515777852973,
+        "target_probability_vector_l1_to_retraining": 1.2129153829488544
+      }
+    },
+    "gale_formal_clean_cifar100_s751_t13": {
+      "prepared_sha256": "9b8d3b6af587303b9c8e710cc4a87c65a0764c47a1d31787073570affdc4e737",
+      "fedau_sha256": "ba69c9cfd453e1e637f079ec16a6fc4aef62e1b68957b5a6e9115b6e1c426277",
+      "No Action": {
+        "global_probability_vector_l1_to_retraining": 0.9776205910800503,
+        "target_probability_vector_l1_to_retraining": 0.9682575995933282,
+        "retained_accuracy_mean": 0.4076536655920033,
+        "mia_gap_to_retraining_absolute": 0.44647231075661875
+      },
+      "FedAU": {
+        "global_probability_vector_l1_to_retraining": 1.1576596360508795,
+        "mia_gap_to_retraining_absolute": 0.028777373978159382,
+        "retained_accuracy_mean": 0.3800100627281738,
+        "target_probability_vector_l1_to_retraining": 1.232287780552263
+      }
+    },
+    "gale_formal_clean_cifar100_s757_t11": {
+      "prepared_sha256": "7197bd4c899463c0c8317f244b8cdd3fd1934f7537e5468e4af22572d47a9328",
+      "fedau_sha256": "cde19dc6311651d36958cc17226e19adea8e5858b7368f506145a164b0220f33",
+      "No Action": {
+        "global_probability_vector_l1_to_retraining": 1.0099289326728145,
+        "target_probability_vector_l1_to_retraining": 0.9703313855157383,
+        "retained_accuracy_mean": 0.41016881476206835,
+        "mia_gap_to_retraining_absolute": 0.4333185105633212
+      },
+      "FedAU": {
+        "global_probability_vector_l1_to_retraining": 1.1882305549840417,
+        "mia_gap_to_retraining_absolute": 0.04606338924966957,
+        "retained_accuracy_mean": 0.37746401965214094,
+        "target_probability_vector_l1_to_retraining": 1.1793593915543803
+      }
+    },
+    "gale_formal_clean_cifar10_s733_t12": {
+      "prepared_sha256": "0730e2cd65152d3dbe0ead169b8c5c99f6ade691ae2c4145ef92bef3e5d5ed81",
+      "fedau_sha256": "499a4bb88911ecfdee178b3d2433aebb8a0cc9f5b88713d5970aebffd96d5c10",
+      "No Action": {
+        "global_probability_vector_l1_to_retraining": 0.5089913473231448,
+        "target_probability_vector_l1_to_retraining": 0.5635076272060197,
+        "retained_accuracy_mean": 0.7207528809438227,
+        "mia_gap_to_retraining_absolute": 0.2527885905358159
+      },
+      "FedAU": {
+        "global_probability_vector_l1_to_retraining": 0.6491347121659737,
+        "mia_gap_to_retraining_absolute": 0.021127225790714688,
+        "retained_accuracy_mean": 0.7719028566162702,
+        "target_probability_vector_l1_to_retraining": 0.9350438575845664
+      }
+    },
+    "gale_formal_clean_cifar10_s739_t13": {
+      "prepared_sha256": "8808f583d3fbd334072b54c5afdd9afb6f2243b1c4c3b2291ec5288b2c2a4f99",
+      "fedau_sha256": "33cdab6cea5f71c9a641279ae12f16317f8ece5106a6667bd660b8666b4660c9",
+      "No Action": {
+        "global_probability_vector_l1_to_retraining": 0.5435880804373547,
+        "target_probability_vector_l1_to_retraining": 0.4750771325963144,
+        "retained_accuracy_mean": 0.7109487128012913,
+        "mia_gap_to_retraining_absolute": 0.22884255282677513
+      },
+      "FedAU": {
+        "global_probability_vector_l1_to_retraining": 0.765672769557096,
+        "mia_gap_to_retraining_absolute": 0.0003860579422292343,
+        "retained_accuracy_mean": 0.7269937605164604,
+        "target_probability_vector_l1_to_retraining": 1.4108272705313338
+      }
+    },
+    "gale_formal_clean_cifar10_s743_t3": {
+      "prepared_sha256": "87a56614258e6e915c7603c1ca0d42b93fbd2430c8c13688001025f0c57a682c",
+      "fedau_sha256": "1773bd8aebbaed3e4e56dad721fdd6f82137468836d273e9cc901c24dba9e0dd",
+      "No Action": {
+        "global_probability_vector_l1_to_retraining": 0.575428691874026,
+        "target_probability_vector_l1_to_retraining": 0.606105130077352,
+        "retained_accuracy_mean": 0.6879529557756106,
+        "mia_gap_to_retraining_absolute": 0.2527636488078716
+      },
+      "FedAU": {
+        "global_probability_vector_l1_to_retraining": 0.6551681583631892,
+        "mia_gap_to_retraining_absolute": 0.004733622935414683,
+        "retained_accuracy_mean": 0.777671892158581,
+        "target_probability_vector_l1_to_retraining": 0.8073814241065076
+      }
+    },
+    "gale_formal_clean_cifar10_s751_t11": {
+      "prepared_sha256": "de40b6269d86873586c4d1ed01ee6b4d8ed57e91bbdbdd22b561e5e1ed9b725b",
+      "fedau_sha256": "d2a05bd42baffa590e77d3a54afdd72315dd7afd7e6d9f862880e9fe5af2d3f6",
+      "No Action": {
+        "global_probability_vector_l1_to_retraining": 0.5356861258963257,
+        "target_probability_vector_l1_to_retraining": 0.6832809267622052,
+        "retained_accuracy_mean": 0.7300607434470171,
+        "mia_gap_to_retraining_absolute": 0.3512323822263901
+      },
+      "FedAU": {
+        "global_probability_vector_l1_to_retraining": 0.6671366465765414,
+        "mia_gap_to_retraining_absolute": 0.015553172808178917,
+        "retained_accuracy_mean": 0.7965681520696472,
+        "target_probability_vector_l1_to_retraining": 0.9251719620658398
+      }
+    },
+    "gale_formal_clean_cifar10_s757_t9": {
+      "prepared_sha256": "15c2aa6af5845ff94b671ffbf1c94e9cc4da7538ce31a313ff45a9d5b73262b2",
+      "fedau_sha256": "0041cbf3092c60b9ddbb092dbb409e556f9711a21ddae9e2109e84332e822e68",
+      "No Action": {
+        "global_probability_vector_l1_to_retraining": 0.5466963012152043,
+        "target_probability_vector_l1_to_retraining": 0.5081107788085938,
+        "retained_accuracy_mean": 0.7147924268766268,
+        "mia_gap_to_retraining_absolute": 0.19017912371134016
+      },
+      "FedAU": {
+        "global_probability_vector_l1_to_retraining": 0.6328589910319616,
+        "mia_gap_to_retraining_absolute": 0.014137886597938132,
+        "retained_accuracy_mean": 0.802951638171927,
+        "target_probability_vector_l1_to_retraining": 0.6682914149493445
+      }
+    },
+    "gale_formal_controlled_cifar100_s733_t8": {
+      "prepared_sha256": "e99194ea196fd7e342b060b4331c8a3d22b57d96ed52101e67f01c957c9d4e38",
+      "fedau_sha256": "104d9998b97a679dd2f0725fa8d0e0bad2c3b3fd0072faf7b3ec8e31fca4eaa3",
+      "No Action": {
+        "global_probability_vector_l1_to_retraining": 0.9751090221224523,
+        "target_probability_vector_l1_to_retraining": 0.9480713358925431,
+        "retained_accuracy_mean": 0.4054556121631134,
+        "trigger_asr": 0.7821939586645469
+      },
+      "FedAU": {
+        "global_probability_vector_l1_to_retraining": 1.1624462166830551,
+        "retained_accuracy_mean": 0.3787836105181509,
+        "target_probability_vector_l1_to_retraining": 1.1896013129893166,
+        "trigger_asr": 0.0037095919448860626
+      }
+    },
+    "gale_formal_controlled_cifar100_s739_t16": {
+      "prepared_sha256": "812c37d3dcb3888a80ec4ff802b97ca6bf9909c376cb85365f293ce73f931650",
+      "fedau_sha256": "022ebfe695e9f1054b47c462ae8548bca047c56de78643bdcfbf830d80fd9b55",
+      "No Action": {
+        "global_probability_vector_l1_to_retraining": 0.9926709972074189,
+        "target_probability_vector_l1_to_retraining": 1.026738640006262,
+        "retained_accuracy_mean": 0.40520147343819074,
+        "trigger_asr": 0.7699256110520722
+      },
+      "FedAU": {
+        "global_probability_vector_l1_to_retraining": 1.1684999111715595,
+        "retained_accuracy_mean": 0.37843463947672373,
+        "target_probability_vector_l1_to_retraining": 1.2590029765460782,
+        "trigger_asr": 0.0010626992561105207
+      }
+    },
+    "gale_formal_controlled_cifar100_s743_t19": {
+      "prepared_sha256": "5eac5a458a16d4779d99d9b99e9ed7540257bc51b12f53e92610729c61c9df0c",
+      "fedau_sha256": "d30d1b90fb3bc0afc3268321757ac6be0a6bdb3efe1103f35b0c460aa790aa95",
+      "No Action": {
+        "global_probability_vector_l1_to_retraining": 0.9783377417478422,
+        "target_probability_vector_l1_to_retraining": 1.0360979590911032,
+        "retained_accuracy_mean": 0.40952098779794327,
+        "trigger_asr": 0.7193446088794926
+      },
+      "FedAU": {
+        "global_probability_vector_l1_to_retraining": 1.1558449439536873,
+        "retained_accuracy_mean": 0.377030567242571,
+        "target_probability_vector_l1_to_retraining": 1.1958991119439606,
+        "trigger_asr": 0.0047568710359408035
+      }
+    },
+    "gale_formal_controlled_cifar100_s751_t5": {
+      "prepared_sha256": "9d172bbef82ade0a9d170fa80fd3a177d6ab61e6a82e34e3c73b6bd23d5a69cd",
+      "fedau_sha256": "1bd9d6d0477dab8eda57b44367c8ad19529dd39c2709941f4a3192e34acf0357",
+      "No Action": {
+        "global_probability_vector_l1_to_retraining": 0.9711084762999556,
+        "target_probability_vector_l1_to_retraining": 0.9959529563424668,
+        "retained_accuracy_mean": 0.40123334454504667,
+        "trigger_asr": 0.7651757188498403
+      },
+      "FedAU": {
+        "global_probability_vector_l1_to_retraining": 1.1625904834594047,
+        "retained_accuracy_mean": 0.370123862715918,
+        "target_probability_vector_l1_to_retraining": 1.2311377211289418,
+        "trigger_asr": 0.001597444089456869
+      }
+    },
+    "gale_formal_controlled_cifar100_s757_t19": {
+      "prepared_sha256": "cdb3803566b2bbd72547859df9d0f18477e994acec82512edc543a42f8909e83",
+      "fedau_sha256": "006cf02bf7ce4134f0b8b4c40baa790baef26133b9736aaebdbd1159bbb6ee16",
+      "No Action": {
+        "global_probability_vector_l1_to_retraining": 1.0003568028865382,
+        "target_probability_vector_l1_to_retraining": 1.054479257684005,
+        "retained_accuracy_mean": 0.40452384980268813,
+        "trigger_asr": 0.6996298254891592
+      },
+      "FedAU": {
+        "global_probability_vector_l1_to_retraining": 1.1819931092968377,
+        "retained_accuracy_mean": 0.3728081547995414,
+        "target_probability_vector_l1_to_retraining": 1.223611147525279,
+        "trigger_asr": 0.0015864621893178213
+      }
+    },
+    "gale_formal_controlled_cifar10_s733_t8": {
+      "prepared_sha256": "d48a75f5b8c3a7f7792d7f4a49ebb0e1029c7e72b1b0759070772bb0f2a02ebe",
+      "fedau_sha256": "40360ceaac4dc15457c04456302ed019b2a1373ae2f33769750cd64210ff33f0",
+      "No Action": {
+        "global_probability_vector_l1_to_retraining": 0.5140272067019658,
+        "target_probability_vector_l1_to_retraining": 0.6082571815041935,
+        "retained_accuracy_mean": 0.7200327087587656,
+        "trigger_asr": 0.6498842592592593
+      },
+      "FedAU": {
+        "global_probability_vector_l1_to_retraining": 0.6407725948876992,
+        "retained_accuracy_mean": 0.7992760722887836,
+        "target_probability_vector_l1_to_retraining": 0.8343962419913658,
+        "trigger_asr": 0.00636574074074074
+      }
+    },
+    "gale_formal_controlled_cifar10_s739_t3": {
+      "prepared_sha256": "1557ed99f42905c091af9a11f0bf4190093868407cbe7cd4179c569c70a30b7c",
+      "fedau_sha256": "1b83d20d8c9eff7ec7028017f75b2c47058f6a2f25874fa788da73d5a1943c6e",
+      "No Action": {
+        "global_probability_vector_l1_to_retraining": 0.5433788239201413,
+        "target_probability_vector_l1_to_retraining": 0.5303068046110222,
+        "retained_accuracy_mean": 0.7024958048714389,
+        "trigger_asr": 0.8073128264654672
+      },
+      "FedAU": {
+        "global_probability_vector_l1_to_retraining": 0.6379151899503164,
+        "retained_accuracy_mean": 0.7699389169680154,
+        "target_probability_vector_l1_to_retraining": 0.751413538608632,
+        "trigger_asr": 0.006964596633778294
+      }
+    },
+    "gale_formal_controlled_cifar10_s743_t19": {
+      "prepared_sha256": "a67f4949845d547fe53d7546f9fc931c38855963a5d81462530452cb17b806d6",
+      "fedau_sha256": "e2ae60b467bf6fd4a67cf96e95983fe2ff9f25946febe612da5b12be0fee4404",
+      "No Action": {
+        "global_probability_vector_l1_to_retraining": 0.5816760882289337,
+        "target_probability_vector_l1_to_retraining": 0.5136849390317316,
+        "retained_accuracy_mean": 0.6949361666323264,
+        "trigger_asr": 0.034482758620689655
+      },
+      "FedAU": {
+        "global_probability_vector_l1_to_retraining": 0.6342264597075314,
+        "retained_accuracy_mean": 0.7858338094471666,
+        "target_probability_vector_l1_to_retraining": 0.7862873465502125,
+        "trigger_asr": 0.013566986998304126
+      }
+    },
+    "gale_formal_controlled_cifar10_s751_t14": {
+      "prepared_sha256": "87ccd1692d7dbe5499b8d32ddfcc6838cdc15eb871994af6f9e5f6edc34a1e7e",
+      "fedau_sha256": "c34670b656d873733a23bb4beb2682e1c581d326dbcc33c43fc59f38522c20c7",
+      "No Action": {
+        "global_probability_vector_l1_to_retraining": 0.584739590821463,
+        "target_probability_vector_l1_to_retraining": 0.5221423682325589,
+        "retained_accuracy_mean": 0.7085159825125367,
+        "trigger_asr": 0.9388924252068745
+      },
+      "FedAU": {
+        "global_probability_vector_l1_to_retraining": 0.9554376134219498,
+        "retained_accuracy_mean": 0.6705084081369688,
+        "target_probability_vector_l1_to_retraining": 1.2570107845750027,
+        "trigger_asr": 0.0019096117122851686
+      }
+    },
+    "gale_formal_controlled_cifar10_s757_t8": {
+      "prepared_sha256": "cdf4663f3d813ecdfa7fb3f44658d971e35cea21dc484b51b6ade5c18e5e7750",
+      "fedau_sha256": "d6d523a58a586cf1081196c7dbcd670ed6ff84091d76e417e628ca7880011616",
+      "No Action": {
+        "global_probability_vector_l1_to_retraining": 0.5672618567512507,
+        "target_probability_vector_l1_to_retraining": 0.5909995360098197,
+        "retained_accuracy_mean": 0.6990574552954789,
+        "trigger_asr": 0.8762522097819682
+      },
+      "FedAU": {
+        "global_probability_vector_l1_to_retraining": 0.6866547463156957,
+        "retained_accuracy_mean": 0.7545452832181307,
+        "target_probability_vector_l1_to_retraining": 0.8281014933549874,
+        "trigger_asr": 0.00648202710665881
+      }
+    }
+  },
+  "published": {
+    "cifar10|CLEAN|No Action": {
+      "global_probability_vector_l1_to_retraining": "0.5421 ± 0.0296",
+      "target_probability_vector_l1_to_retraining": "0.5672 ± 0.1020",
+      "retained_accuracy_mean": "0.7129 ± 0.0195",
+      "mia_gap_to_retraining_absolute": "0.2552 ± 0.0739"
+    },
+    "cifar10|CLEAN|FedAU": {
+      "global_probability_vector_l1_to_retraining": "0.6740 ± 0.0655",
+      "target_probability_vector_l1_to_retraining": "0.9493 ± 0.3473",
+      "retained_accuracy_mean": "0.7752 ± 0.0371",
+      "mia_gap_to_retraining_absolute": "0.0112 ± 0.0105"
+    },
+    "cifar100|CLEAN|No Action": {
+      "global_probability_vector_l1_to_retraining": "0.9788 ± 0.0246",
+      "target_probability_vector_l1_to_retraining": "0.9833 ± 0.0208",
+      "retained_accuracy_mean": "0.4083 ± 0.0037",
+      "mia_gap_to_retraining_absolute": "0.4320 ± 0.0181"
+    },
+    "cifar100|CLEAN|FedAU": {
+      "global_probability_vector_l1_to_retraining": "1.1639 ± 0.0174",
+      "target_probability_vector_l1_to_retraining": "1.2075 ± 0.0241",
+      "retained_accuracy_mean": "0.3783 ± 0.0070",
+      "mia_gap_to_retraining_absolute": "0.0339 ± 0.0122"
+    },
+    "cifar10|CONTROLLED|No Action": {
+      "global_probability_vector_l1_to_retraining": "0.5582 ± 0.0368",
+      "target_probability_vector_l1_to_retraining": "0.5531 ± 0.0538",
+      "retained_accuracy_mean": "0.7050 ± 0.0121",
+      "trigger_asr": "0.6614 ± 0.4552"
+    },
+    "cifar10|CONTROLLED|FedAU": {
+      "global_probability_vector_l1_to_retraining": "0.7110 ± 0.1717",
+      "target_probability_vector_l1_to_retraining": "0.8914 ± 0.2572",
+      "retained_accuracy_mean": "0.7560 ± 0.0629",
+      "trigger_asr": "0.0071 ± 0.0052"
+    },
+    "cifar100|CONTROLLED|No Action": {
+      "global_probability_vector_l1_to_retraining": "0.9835 ± 0.0154",
+      "target_probability_vector_l1_to_retraining": "1.0123 ± 0.0517",
+      "retained_accuracy_mean": "0.4052 ± 0.0037",
+      "trigger_asr": "0.7473 ± 0.0443"
+    },
+    "cifar100|CONTROLLED|FedAU": {
+      "global_probability_vector_l1_to_retraining": "1.1663 ± 0.0122",
+      "target_probability_vector_l1_to_retraining": "1.2199 ± 0.0349",
+      "retained_accuracy_mean": "0.3754 ± 0.0047",
+      "trigger_asr": "0.0025 ± 0.0020"
+    }
+  }
+}
